@@ -1,0 +1,11 @@
+node_modules/
+.env
+dist/
+*.log
+.DS_Store
+.idea/
+*.local
+
+# Persistent data store (tokens, mappings, contact ID index).
+# Contains encrypted secrets — never commit.
+data/

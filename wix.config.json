@@ -1,0 +1,13 @@
+{
+  "name": "Wix HubSpot Sync",
+  "version": "1.0.0",
+  "description": "Connect Wix contacts and forms to HubSpot with bi-directional sync and UTM attribution",
+  "appId": "",
+  "dashboard": {
+    "iframeUrl": "https://your-dashboard-url.com",
+    "pages": [
+      { "name": "Connect", "path": "/connect" },
+      { "name": "Field Mapping", "path": "/mapping" }
+    ]
+  }
+}

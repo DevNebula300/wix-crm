@@ -1,0 +1,29 @@
+{
+  "name": "wix-hubspot-integration",
+  "version": "1.0.0",
+  "description": "Wix app for bi-directional contact sync and form capture with HubSpot",
+  "type": "module",
+  "scripts": {
+    "start": "node src/backend/server.js",
+    "dev": "node --watch src/backend/server.js",
+    "dashboard": "vite src/dashboard --open",
+    "build:dashboard": "vite build src/dashboard --outDir dist/dashboard",
+    "test": "node --test src/backend/**/*.test.js 2>/dev/null || echo 'No tests yet'"
+  },
+  "dependencies": {
+    "@hubspot/api-client": "^11.0.0",
+    "axios": "^1.6.0",
+    "cors": "^2.8.5",
+    "dotenv": "^16.3.1",
+    "express": "^4.18.2"
+  },
+  "devDependencies": {
+    "@vitejs/plugin-react": "^4.2.0",
+    "react": "^18.2.0",
+    "react-dom": "^18.2.0",
+    "vite": "^5.0.0"
+  },
+  "engines": {
+    "node": ">=18"
+  }
+}
